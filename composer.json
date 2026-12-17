@@ -16,15 +16,15 @@
     ],
     "homepage": "https://github.com/antoninmasek/laravel-model-hashids",
     "require": {
-        "php": "^8.1",
+        "php": "^8.2",
         "antoninmasek/laravel-hashids": "^1.1.0",
-        "illuminate/contracts": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/contracts": "^12.0 || ^13.0",
         "spatie/laravel-package-tools": "^1.14.1"
     },
     "require-dev": {
         "laravel/pint": "^1.5",
-        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0 || ^11.0",
-        "phpunit/phpunit": "^10.1 || ^11.0 || ^12.0",
+        "orchestra/testbench": "^10.0 || ^11.0",
+        "phpunit/phpunit": "^11.0 || ^12.0",
         "spatie/laravel-ray": "^1.40."
     },
     "minimum-stability": "stable",
